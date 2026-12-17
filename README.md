@@ -100,10 +100,21 @@ Modern architectures allow for the deliberate implementation of systems that don
 
 1. A new intermediate category of ownership between direct private property and executor estates.
 1. Many new kinds of financial products.
+1. Need Government input and guidance to help shape this.
+
+Some figures:
+1. Suppose half of the adult human population opted for **Cryonic Preservation** with a one-time fee of `$150K`: `$431.25T`. That's probably conservative given the amount of concern human societies have shown towards immortalizing beloved figures historically (the Pyramids, Taj Mahal, and most of the greatest and oldest architectual feats are testaments to grief and loss around death).
 
 ### Compound Interest
 
 1. Observe that: `$1` Compounded Annually  at `11%` for `100` Years grows to `$34,064.18` (pre-inflation adjusted).
+
+### Lack of Financing
+
+1. Today's financing is adhoc and sadly punishes those who would most likely benefit from **Cryonic Preservation**.
+1. There is possibly only one reputable **Cryonic Preservation** firm in the USA. 
+    * And members fund their accounts through **Life Insurance Policies**.
+    * This is extremely adhoc and prohibitive for older people since most **Life Insurance Policies** are inexpensive only if you buy early and young.
 
 ## References
 
