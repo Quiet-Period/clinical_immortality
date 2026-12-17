@@ -17,6 +17,7 @@ Tissue, organ, and cell rejuvenation technologies:
     * A Stem Cell.
     * Cloned.
     * *This means that any organ, the brain, the entire body, can be regenerated for any Person from a single hair, skin Cell.*
+1. **Organ Printing**
 1. TBD - there are like a million of these
 
 ## Clinical Immortality Argument
