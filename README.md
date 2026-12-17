@@ -1,0 +1,113 @@
+# clinical_immortality
+
+*Some sample code and some data was generated using A.I. - this document, the original blog, idea, and research weren't*.
+
+> I've been talking about this rough idea on and off for several years after being inspired by work being undertaken at [Alcor](https://www.alcor.org/) and others.
+
+## Cryopreservation
+
+TBD
+
+### Research Milestones
+
+Significant scientific and medical progress on several relevant matters have advanced at a brisk pace in multiple critical STEM areas.
+
+Tissue, organ, and cell rejuvenation technologies:
+1. **Induced Pluripotent Stem Cells** - any surviving Cell from a Human Body can be transformed into:
+    * A Stem Cell.
+    * Cloned.
+    * *This means that any organ, the brain, the entire body, can be regenerated for any Person from a single hair, skin Cell.*
+1. TBD - there are like a million of these
+
+## Clinical Immortality Argument
+
+Most philosophers (Kant, Aquinas, Locke, Hobbes, Spinoza) have accepted something like:
+
+1. Let `S(X)` be a **Function** describing the **Likelihood of Survival** given some **Event** (**Scenario**) `X`.
+   * e.g. Where `S(X)` is a **Function** mapping some **Event** `X` to the **Real Interval** `[0,1]`.
+1. **[SURVIVAL]** 
+    * Given two mutually exclusive **Events** `A` and `B`:
+      * If `S(A) > S(B)` then `A` is strictly *more* **Rational** than `B`.
+    * We'll write `R(A) > R(B)` when `A` is strictly *more* **Rational** than `B`.
+
+Let:
+
+3. `HC` be any **Event** where a Person is **Cryonically Preserved**. 
+    * (We are excluding fraudulent, pseudo-scientific, claims here - only legitimate STEM scenarios are considered.)
+4. `D` be any **Event** where a Person undergoes permanent and irreversible **Destruction** as an outcome.
+5. `HC` and `D` are mutually exclusive.
+    * No Person who has undergone (legitimate STEM) **Cryonically Preservation** has been **Destroyed**.
+    * Even if they were to be partially **Damaged**, as long as they were to remain frozen/**Preserved** they would not be **Destroyed**. (Given **Research Milestones**, above.)
+    * It is almost impossible to **Destroy** a Person if they are at least partially frozen/**Preserved**. (Given **Research Milestones**, above.)
+6. Given current advances in Freezing technology, `HC`: `S(HC) > S(D)`.
+    * Therefore, `R(HC) > R(D)`.
+
+And:
+
+7. **[ADVANCES]** 
+    * `S(HC)` will also increase with Time due to medical, health advances in STEM and **Cryopreservation** technology.
+    * As Time `t` goes to `∞`, `S(HC) = 1`.
+
+### Succinct Formal Argument
+
+**Present Life-Death Triad**:
+
+1. `S(D) = 0`
+1. `S(HC) > 0`
+1. `S(HC) > S(D)`
+
+**[SURVIVAL]**
+
+1. `S(A) > S(B) ⇒ R(A) > R(B)`
+
+**[ADVANCES]**
+
+1. `[lim t→∞] Sₜ(HC) = 1`
+
+## Applied Philosophy
+
+### Destruction vs. Death
+
+We have to be cautious here since "Death" (as a notion) invites a lot of confusion, crossing-contexts, and conflict inter-definitions (legal, religious, scientific/medical, philosophical, etc.):
+
+1. **Legal Death** - "Death" as defined under a specific legal arrangement ("Brain Death", etc.).
+1. **Destruction** - philosophers have tended to prefer this verbiage to address common, objective criteria that transcends any specific cultural or legal context. (e.g. - **Destruction** or cessation as it pertains to traditional notions like: **Perdurance**, **Endurance**, etc.)
+1. TBD
+
+> Critically, **Clinical Immortality** and the **End of Death** should be understood in the philosopher's sense of the word. A Person who has attained **Clinical Immortality** cannot or will not be **Destroyed** (except under the most freak low probability circumstances).
+
+### Replacing Capital Punishment
+
+**Clinical Immortality** is strictly more ethical than existing Capital Punishment practices:
+1. Capital Punishment today results in permanent, irreversible **Destruction** of a potentially innocent Person.
+1. **Cryonic Preservation** can be indefinite (paralleling existing Capital Punishment practices) but offers full rejuvenation in the case of innocence.
+
+### Beyond Abortion
+
+Clearly, **Clinical Immortality** can offer an intermediate position within the Abortion debate whereby extracted Embryos, Fetuses, etc. can be safely **Preserved** (and potentially allowed to grow to full term, maturity, viability).
+
+### Zero Trust
+
+Modern architectures allow for the deliberate implementation of systems that don't presuppose benign Human, Agentic AI, or another kinds of plausible supervision. These system
+
+## Economics of Immortality
+
+### Populations that Never Decline
+
+1. Consider South Korea, Japan, and other Post-industrial societies facing population cliffs, demographic catastrophe, extinction.
+
+### Property Ownership Beyond Legal Death
+
+1. A new intermediate category of ownership between direct private property and executor estates.
+1. Many new kinds of financial products.
+
+### Compound Interest
+
+1. Observe that: `$1` Compounded Annually  at `11%` for `100` Years grows to `$34,064.18` (pre-inflation adjusted).
+
+## References
+
+1. https://www.alcor.org/
+1. https://pmc.ncbi.nlm.nih.gov/articles/PMC4733321/
+1. https://pmc.ncbi.nlm.nih.gov/articles/PMC9219731/
+1. https://www.yahoo.com/news/scientists-successfully-revive-animal-frozen-104154890.html
