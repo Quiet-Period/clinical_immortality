@@ -69,13 +69,13 @@ And:
 
 ### Destruction vs. Death
 
-We have to be cautious here since "Death" (as a notion) invites a lot of confusion, crossing-contexts, and conflict inter-definitions (legal, religious, scientific/medical, philosophical, etc.):
+We have to be cautious here since "Death" (as a notion) invites a lot of confusion, crossing-contexts, and conflicting inter-definitions (legal, religious, scientific/medical, philosophical, etc.):
 
 1. **Legal Death** - "Death" as defined under a specific legal arrangement ("Brain Death", etc.).
 1. **Destruction** - philosophers have tended to prefer this verbiage to address common, objective criteria that transcends any specific cultural or legal context. (e.g. - **Destruction** or cessation as it pertains to traditional notions like: **Perdurance**, **Endurance**, etc.)
 1. TBD
 
-> Critically, **Clinical Immortality** and the **End of Death** should be understood in the philosopher's sense of the word. A Person who has attained **Clinical Immortality** cannot or will not be **Destroyed** (except under the most freak low probability circumstances).
+> Critically, **Clinical Immortality** and the **End of Death** should be understood in the philosopher's sense of the word. A Person who has attained **Clinical Immortality** cannot or will not be **Destroyed** (except under the most freakish low probability circumstances).
 
 ### Replacing Capital Punishment
 
