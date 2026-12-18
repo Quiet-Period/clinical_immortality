@@ -55,7 +55,7 @@ And:
 
 1. `S(D) = 0`
 1. `S(HC) > 0`
-1. `S(HC) > S(D)`
+1. ∴ `S(HC) > S(D)`
 
 **[SURVIVAL]**
 
