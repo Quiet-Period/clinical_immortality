@@ -110,7 +110,7 @@ Modern architectures allow for the deliberate implementation of systems that don
 
 Some figures:
 1. Suppose half of the adult human population opted for **Cryonic Preservation** with a one-time fee of `$150K`: `$431.25T`. That's probably conservative given the amount of concern human societies have shown towards immortalizing beloved figures historically (the Pyramids, Taj Mahal, and most of the greatest and oldest architectual feats are testaments to grief and loss around death).
-1. Consider the various financial accounts that would require maintainence, compliance that would silently compound and accrue down through time and history. *Subscription*-based accounts that would *never* cease (since the account holder are never destroyed). Imagine the stabilizing influence of these measures.
+1. Consider the various financial accounts that would require maintainence, compliance that would silently compound and accrue (down through time and history). *Subscription*-based accounts that would *never* cease (since the account holders are *never* destroyed). Imagine the stabilizing influence of these measures.
 
 ### Compound Interest
 
