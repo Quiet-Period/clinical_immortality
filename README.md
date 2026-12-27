@@ -97,18 +97,24 @@ Modern architectures allow for the deliberate implementation of systems that don
 
 1. Consider South Korea, Japan, and other Post-industrial societies facing population cliffs, demographic catastrophe, extinction.
 
+### Equalizer of Misfortune
+
+1. Those who are presently born without remedies to fatal illness have an increasingly viable path to survive. 
+1. What isn't possible in our time will become so in the (far) future.
+
 ### Property Ownership Beyond Legal Death
 
-1. A new intermediate category of ownership between direct private property and executor estates.
+1. A new intermediate category of ownership between direct private property and executor estates. (That is *in between* those things we own in life and those things we pass on in death.)
 1. Many new kinds of financial products.
 1. Need Government input and guidance to help shape this.
 
 Some figures:
 1. Suppose half of the adult human population opted for **Cryonic Preservation** with a one-time fee of `$150K`: `$431.25T`. That's probably conservative given the amount of concern human societies have shown towards immortalizing beloved figures historically (the Pyramids, Taj Mahal, and most of the greatest and oldest architectual feats are testaments to grief and loss around death).
+1. Consider the various financial accounts that would require maintainence, compliance that would silently compound and accrue down through time and history. *Subscription*-based accounts that would *never* cease (since the account holder are never destroyed). Imagine the stabilizing influence of these measures.
 
 ### Compound Interest
 
-1. Observe that: `$1` Compounded Annually  at `11%` for `100` Years grows to `$34,064.18` (pre-inflation adjusted).
+1. Observe that: `$1` Compounded Annually  at `11%` for `100` Years grows to `$34,064.18` (pre-inflation adjusted). Most of those who would opt for `HC` might reawaken to astronomical sums of whatever currency or equivalent that'd be used in such future circumstances.
 
 ### Lack of Financing
 
